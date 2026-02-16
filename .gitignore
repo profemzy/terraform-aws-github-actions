@@ -1,0 +1,22 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+*.tfplan.*
+*.tfvars.bak
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Sensitive keys
+terraform-manifests/ssh-keys/*
+!terraform-manifests/ssh-keys/README.md
+
+# OS junk
+.DS_Store

@@ -1,0 +1,17 @@
+# To find this folder on your computer:
+
+1. Open Finder
+2. Search for: "aws-terraform-github-actions"
+3. Or search for: "titans-azure-devops"
+
+The AWS project is located at:
+titans-azure-devops/aws-terraform-github-actions/
+
+# Or from Terminal:
+cd ~/
+find . -name "aws-terraform-github-actions" -type d 2>/dev/null
+
+# Common locations:
+- ~/titans-azure-devops/aws-terraform-github-actions/
+- ~/Documents/titans-azure-devops/aws-terraform-github-actions/
+- ~/Desktop/titans-azure-devops/aws-terraform-github-actions/
